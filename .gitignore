@@ -1,0 +1,8 @@
+node_modules/
+.env
+cookies.json
+friends.json
+bookings.log
+screenshots/
+.browser-data/
+.browser-data-*/

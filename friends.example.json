@@ -1,0 +1,12 @@
+[
+  {
+    "username": "friend1@example.com",
+    "password": "friend1password",
+    "numPlayers": 4
+  },
+  {
+    "username": "friend2@example.com",
+    "password": "friend2password",
+    "numPlayers": 2
+  }
+]

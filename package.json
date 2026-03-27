@@ -1,0 +1,23 @@
+{
+  "name": "golf-bot",
+  "version": "1.0.0",
+  "description": "Automated tee time booking bot for Bergen County Golf (CPS Golf)",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "schedule": "node src/scheduler.js",
+    "test": "node src/index.js --search-only --no-wait",
+    "login": "node src/index.js --login-only",
+    "manual-login": "node src/index.js --manual-login",
+    "multi": "node src/multi-run.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.9.16",
+    "playwright": "^1.49.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
